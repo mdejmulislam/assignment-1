@@ -1,0 +1,31 @@
+<component name="libraryTable">
+  <library name="Dart SDK">
+    <CLASSES>
+      <root url="file://$DART_PATH$/lib/_internal" />
+      <root url="file://$DART_PATH$/lib/async" />
+      <root url="file://$DART_PATH$/lib/cli" />
+      <root url="file://$DART_PATH$/lib/collection" />
+      <root url="file://$DART_PATH$/lib/concurrent" />
+      <root url="file://$DART_PATH$/lib/convert" />
+      <root url="file://$DART_PATH$/lib/core" />
+      <root url="file://$DART_PATH$/lib/developer" />
+      <root url="file://$DART_PATH$/lib/ffi" />
+      <root url="file://$DART_PATH$/lib/html" />
+      <root url="file://$DART_PATH$/lib/indexed_db" />
+      <root url="file://$DART_PATH$/lib/io" />
+      <root url="file://$DART_PATH$/lib/isolate" />
+      <root url="file://$DART_PATH$/lib/js" />
+      <root url="file://$DART_PATH$/lib/js_interop" />
+      <root url="file://$DART_PATH$/lib/js_interop_unsafe" />
+      <root url="file://$DART_PATH$/lib/js_util" />
+      <root url="file://$DART_PATH$/lib/math" />
+      <root url="file://$DART_PATH$/lib/mirrors" />
+      <root url="file://$DART_PATH$/lib/svg" />
+      <root url="file://$DART_PATH$/lib/typed_data" />
+      <root url="file://$DART_PATH$/lib/web_audio" />
+      <root url="file://$DART_PATH$/lib/web_gl" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>
